@@ -1,0 +1,5 @@
+DB_TABLE_STREETS_QGIS_INPUT = "FDHStreetLine"
+DB_TABLE_STREETS = "DumbHexatronicStreets"
+DB_TABLE_HOUSEHOLD = "Hexatronics_Addresses"
+DB_TABLE_STREET_HOUSEHOLD_MAPPING = "street_household_mapping"
+# DB_TABLE_STREETS = "streets"
